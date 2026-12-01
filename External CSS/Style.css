@@ -1,0 +1,29 @@
+body
+{
+    background-color: aqua;
+     font-family: fantasy;
+     text-align: center;
+
+}
+
+/*Styling of HEading*/
+h1{
+    color: darkgrey;
+    font-size:20px;
+}
+
+/*Styling of paragraph*/
+p{
+    color: bisque;
+    font-size:50px;
+
+}
+
+h2{
+    color: darkkhaki;
+}
+button{
+    background-color: palevioletred;
+    color: darkblue;
+     border: chartreuse;
+}
